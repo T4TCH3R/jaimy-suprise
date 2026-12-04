@@ -1,0 +1,71 @@
+export const GIRL_PALETTES = {
+  blonde: {
+    hair: "#e8c860",
+    hairDark: "#c4a040",
+    skin: "#e8b58a",
+    top: "#e6a5b8",
+    topDark: "#c47090",
+    eye: "#1a1512",
+    bottom: "#2a2a3a",
+    shoe: "#e8e8e8",
+  },
+  brunette: {
+    hair: "#6a4530",
+    hairDark: "#3a2518",
+    skin: "#e8b58a",
+    top: "#4a90b8",
+    topDark: "#3a7098",
+    eye: "#1a1512",
+    bottom: "#2a2a3a",
+    shoe: "#e8e8e8",
+  },
+  redhead: {
+    hair: "#c1502e",
+    hairDark: "#8f3820",
+    skin: "#e8b58a",
+    top: "#4c7a4f",
+    topDark: "#2f5233",
+    eye: "#1a1512",
+    bottom: "#2a2a3a",
+    shoe: "#e8e8e8",
+  },
+  sporty: {
+    hair: "#1a1512",
+    hairDark: "#0a0806",
+    skin: "#e8b58a",
+    top: "#e8e8e8",
+    topDark: "#c0c0c0",
+    eye: "#1a1512",
+    bottom: "#2a2a3a",
+    shoe: "#c1272d",
+    band: "#c1272d",
+  },
+};
+
+const GIRL_BASE = [
+  [4, 0, 8, 3, "hair"],
+  [3, 1, 1, 2, "hair"],
+  [12, 1, 1, 2, "hair"],
+  [5, 3, 6, 4, "skin"],
+  [6, 5, 1, 1, "eye"],
+  [9, 5, 1, 1, "eye"],
+  [3, 3, 2, 5, "hair"],
+  [11, 3, 2, 5, "hair"],
+  [5, 7, 6, 4, "top"],
+  [5, 7, 6, 1, "topDark"],
+  [3, 8, 2, 3, "skin"],
+  [11, 8, 2, 3, "skin"],
+  [5, 11, 6, 4, "bottom"],
+  [5, 15, 3, 1, "shoe"],
+  [8, 15, 3, 1, "shoe"],
+];
+
+export const GIRL_SHAPES = {
+  blonde: GIRL_BASE,
+  brunette: GIRL_BASE,
+  redhead: GIRL_BASE,
+  sporty: [
+    ...GIRL_BASE,
+    [4, 0, 8, 1, "band"],
+  ],
+};
